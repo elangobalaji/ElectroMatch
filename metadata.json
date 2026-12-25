@@ -1,0 +1,6 @@
+{
+  "name": "ElectroMatch",
+  "description": "Resume-matched battery and semiconductor career finder across Taiwan, Singapore, Germany, the UK, and Australia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
